@@ -25,7 +25,7 @@ export default function Home() {
                 AI Efficiency & Deployment Simulator
               </h2>
               <p className="text-slate-600 max-w-2xl mx-auto">
-                Interactive project-scoping tool to estimate how tensor-network-based compression impacts LLM deployment cost, latency and risk.
+                Interactive case study demonstrating how the Atlas Knowledge Brain optimizations (RAG, caching, smart routing) reduce LLM deployment cost and latency.
               </p>
             </div>
 
@@ -33,7 +33,7 @@ export default function Home() {
 
             <div className="mt-8 text-center max-w-2xl mx-auto">
               <p className="text-sm text-slate-500">
-                💡 This simulator frames AI efficiency discussions with stakeholders, connecting financial impact, architecture choices, and delivery plans.
+                💡 This simulator uses real Atlas metrics to demonstrate how RAG architecture, semantic caching, and intelligent query routing deliver measurable efficiency gains.
               </p>
             </div>
           </div>

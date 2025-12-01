@@ -104,12 +104,12 @@ export default function EfficiencySimulator() {
                             />
                         </div>
 
-                        {/* Compression Toggle */}
+                        {/* Atlas Optimization Toggle */}
                         <div className="pt-4 border-t border-slate-200">
                             <label className="flex items-center justify-between cursor-pointer group">
                                 <div className="flex flex-col">
-                                    <span className="text-sm font-semibold text-slate-900 group-hover:text-blue-600 transition-colors">Enable CompactifAI Logic</span>
-                                    <span className="text-xs text-slate-500">Tensor network compression</span>
+                                    <span className="text-sm font-semibold text-slate-900 group-hover:text-blue-600 transition-colors">Enable Atlas Optimization</span>
+                                    <span className="text-xs text-slate-500">RAG + Caching + Smart Routing</span>
                                 </div>
                                 <div className="relative">
                                     <input
@@ -172,7 +172,7 @@ export default function EfficiencySimulator() {
                                 >
                                     <Badge variant="success" className="px-3 py-1 text-sm shadow-sm border-green-200 bg-green-50 text-green-700">
                                         <Zap className="w-3 h-3 mr-1.5 fill-current" />
-                                        CompactifAI Logic Applied
+                                        Atlas Optimization Active
                                     </Badge>
                                 </motion.div>
                             )}
